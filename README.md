@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Welcome to my first dashboard! I am a big fan of PC games, that's why for my first ever data analysis project I went with this specific topic. This dashboard is designed for **gamers and people who are simply interested in the game market**. Using a rich real-world dataset of games that were released in 2014-2024 in the most popular STEAM platform, this single-page interface shows multiple core insights and patterns through the decade.
+Welcome to my first dashboard! I am a big fan of PC games, that's why for my first ever data analysis project I went with this specific topic. This dashboard is designed for **gamers and people who are simply interested in the game market**. Using a rich real-world dataset of games that were released in 2014-2024 in Steam platform, this single-page interface shows multiple core insights and patterns through the decade.
 
 ## Skills Showcased
 
